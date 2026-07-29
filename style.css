@@ -1,0 +1,80 @@
+ body {
+        background : linear-gradient(to left, darkred,black,darkred,black,darkred,black ,darkred);
+      }
+      h1 {
+        color: white;
+        text-align: center;
+        font-size: 100px;
+        position: relative;
+        z-index: 1;
+
+      }
+
+      h6 {
+        text-align: center;
+        color: white;
+
+      }
+      .small{
+        width: 300px;
+        background-color: azure;
+        text-align: center;
+        border-radius: 20px;
+        transition: all 0.5s ease-in-out;
+
+
+      }
+      
+      .Mainimage{
+        transition: all 1.5s ease-in-out;
+        width : 500px;
+        height: 200px;
+        margin-left: 32%;
+        margin-top: 30px;
+        border-radius: 20px;
+        z-index: 0;
+        position: relative;
+      }
+      body:hover .Mainimage{
+        margin-top: -250px;
+         
+      }
+
+      h2{
+        text-align: center;
+        color: white;
+        margin: 30px;
+      }
+
+      .small img{
+        width : 300px;
+        height: 250px;
+        margin-left: 0%;
+        margin-top: 0px;
+        border-radius: 20px;
+        border: 0px silver solid;
+        position: relative;
+      
+
+        
+      }
+      .small button{
+        width: 90%;
+        height: 50px;
+        font-size: large;
+        background-color: white;
+        margin-bottom: 10px;
+        color: black;
+        border: 0px solid white;
+        font-weight: bold;
+      }
+
+      .Main{
+           display: flex;
+           justify-content: space-evenly;
+
+      }
+      .small:hover{
+       transform: translateY(-20px);
+
+      }
